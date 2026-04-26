@@ -81,7 +81,6 @@ Exemplo:
 Utilizando Jakarta Validation:
 
 * `@NotBlank`
-* `@NotNull`
 * `@Email` (quando aplicável)
 * `@Valid`
 
